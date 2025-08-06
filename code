@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(){
+    int scores[10];
+    for(int i=0;i<10;i++){
+        printf("enter the mark of a student\n");
+        scanf("%d",&scores[i]);
+
+    }
+    for(int x=0;x<10;x++){
+        printf("The entered value\n%d\n",scores[x]);
+        int avg;
+        
+    }
+
+
+    
+}
